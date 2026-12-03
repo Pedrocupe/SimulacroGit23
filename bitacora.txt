@@ -10,4 +10,7 @@
 02     edit
 03     add + commit
 04     push
-05     
+06     add + commit
+07     branch develop
+07     branch feature
+08     checkout feature
