@@ -1,0 +1,26 @@
+%%==================================================================%%
+%%           Métodos de Desarrollo - Test de Git (EJEMPLO)          %%
+%%==================================================================%%
+%% Alumno (Apellidos, Nombre): Pérez Gómez, Ana                     %%
+%%==================================================================%%
+
+ Paso   Acción                       Notas
+====== ============================ ================================
+ 01     clone
+ 02     add + commit
+ 03     branch Prueba + checkout Prueba
+ 04     add + commit
+ 05     checkout master
+ 06     merge Prueba                 Fusión por fast-forward
+ 07     push                         Error: rechazado, fuera de
+                                     sincronía
+        pull                         Fusión recursiva con conflictos
+                                     en bitacora.txt
+        edit bitacora.txt            Se conservan ambos cambios
+        add + commit
+        push
+ 08     stash
+ 09     checkout Prueba
+ 10     stash pop
+ 11     tag Ejemplo
+ 12     push origin Ejemplo
