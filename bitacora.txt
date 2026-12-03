@@ -40,3 +40,10 @@
 31     push -u origin develop
 32     checkout feature/Ticket222
 33     checkout develop -- bitacora.txt
+
+35     add + commit 
+36     checkout develop
+37     merge --no-ff feature/Ticket222 Da conflictos por la última línea, 
+                                        se mantienen los camnbios
+38     checkout master
+39     merge --no-ff develop 
