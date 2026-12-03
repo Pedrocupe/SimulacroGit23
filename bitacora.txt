@@ -16,3 +16,9 @@
 08     checkout feature
 
 14     stash + checkout
+
+18     stash apply                    Si hay conflictos re resuelven pero en 				      principio aparecen los pasos del 10 al 				      12 en bitacora
+19     add + commit
+20     checkout develop
+21     branch feature/Ticket222
+22     checkout feature/Ticket222     La fusión de feature/Ticket220 en 				      develop sería fast-forward ya que no 				      hubo ningún commit en develop
