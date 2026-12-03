@@ -10,4 +10,10 @@
 02     edit
 03     add + commit
 04     push
-05     
+
+10     add + commit
+11     branch feature/Ticket221
+12     checkout feature/Ticket221
+
+16     add + commit
+17     checkout feature/Ticket221
